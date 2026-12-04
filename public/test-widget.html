@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Demo Store | OmniChat Live Test</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.5; }
+    header { background: #ffffff; border-bottom: 1px solid #e2e8f0; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+    .brand { font-size: 18px; font-weight: 700; color: #1f2937; display: flex; align-items: center; gap: 8px; }
+    .nav-links { display: flex; gap: 16px; font-size: 13px; font-weight: 500; color: #64748b; }
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .btn-chat-launch { background: linear-gradient(135deg, #ea580c, #c2410c); color: #ffffff; border: none; border-radius: 8px; padding: 8px 16px; font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(234, 88, 12, 0.3); transition: all 0.15s ease; }
+    .btn-chat-launch:hover { background: linear-gradient(135deg, #c2410c, #9a3412); transform: translateY(-1px); }
+    .hero { max-width: 900px; margin: 32px auto 20px; padding: 0 24px; text-align: center; }
+    .badge { display: inline-flex; align-items: center; gap: 6px; background: #fff7ed; color: #ea580c; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-bottom: 12px; border: 1px solid #ffedd5; }
+    .badge .dot { width: 8px; height: 8px; border-radius: 50%; background: #10b981; display: inline-block; animation: pulse 1.5s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.2); } }
+    h1 { font-size: 32px; font-weight: 800; color: #1f2937; line-height: 1.2; margin-bottom: 12px; }
+    p.lead { font-size: 15px; color: #64748b; max-width: 680px; margin: 0 auto 24px; }
+    .quick-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 24px; }
+    .chip { background: #ffffff; border: 1px solid #cbd5e1; color: #374151; padding: 8px 14px; border-radius: 20px; font-size: 13px; font-weight: 500; cursor: pointer; transition: all 0.15s ease; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+    .chip:hover { border-color: #ea580c; color: #ea580c; background: #fff7ed; transform: translateY(-1px); }
+    .banner { background: #1f2937; color: #ffffff; padding: 18px 24px; border-radius: 12px; max-width: 900px; margin: 0 auto 24px; display: flex; flex-direction: column; md-flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; text-align: left; }
+    .banner-text h3 { font-size: 15px; margin-bottom: 4px; }
+    .banner-text p { color: #94a3b8; font-size: 13px; margin: 0; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; max-width: 900px; margin: 0 auto 40px; padding: 0 24px; }
+    .card { background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; padding: 20px; text-align: left; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
+    .card h3 { font-size: 15px; margin-bottom: 6px; color: #1f2937; display: flex; align-items: center; gap: 6px; }
+    .card p { font-size: 13px; margin: 0; color: #64748b; line-height: 1.45; }
+    .site-info-bar { background: #f1f5f9; border-top: 1px solid #e2e8f0; padding: 10px 24px; font-size: 12px; color: #64748b; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span style="font-size: 20px;">🛍️</span> <span id="site-display-name">Apex Storefront</span>
+    </div>
+    <div class="nav-links">
+      <span>Products</span>
+      <span>Enterprise</span>
+      <span>Pricing</span>
+      <span>Documentation</span>
+    </div>
+    <div class="header-actions">
+      <button class="btn-chat-launch" id="btn-launch-header" onclick="triggerOpenChat()">
+        <span>💬 Launch Chat</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="badge">
+        <span class="dot"></span>
+        <span>OmniChat Live Widget Running</span>
+      </div>
+      <h1>Test the Live Customer Support Experience</h1>
+      <p class="lead">
+        This is a simulated customer storefront with the OmniChat JavaScript widget embedded.
+        Click <strong>Launch Chat</strong> or any sample prompt below to initiate an instant live session!
+      </p>
+
+      <div class="quick-actions">
+        <button class="chip" onclick="sendQuickPrompt('What core cloud services do you offer?')">
+          ☁️ "What cloud services do you offer?"
+        </button>
+        <button class="chip" onclick="sendQuickPrompt('What are your subscription pricing plans?')">
+          💰 "What are your pricing plans?"
+        </button>
+        <button class="chip" onclick="sendQuickPrompt('What is your refund policy?')">
+          🔄 "What is your refund policy?"
+        </button>
+        <button class="chip" onclick="sendQuickPrompt('What are your customer support hours?')">
+          ⏰ "What are your support hours?"
+        </button>
+      </div>
+    </section>
+
+    <div class="banner">
+      <div class="banner-text">
+        <h3>Connected to OmniChat Agent Dashboard</h3>
+        <p>Messages typed in this test store stream in real-time to your dashboard via bi-directional WebSockets.</p>
+      </div>
+      <button class="btn-chat-launch" onclick="triggerOpenChat()">
+        <span>Open Chat Window →</span>
+      </button>
+    </div>
+
+    <section class="card-grid">
+      <div class="card">
+        <h3>⚡ Real-Time WebSockets</h3>
+        <p>Instant bi-directional messaging between customers, AI agent, and human support desk.</p>
+      </div>
+      <div class="card">
+        <h3>🤖 Grounded AI Support</h3>
+        <p>Answers customer questions instantly with verified citations from your uploaded knowledge docs.</p>
+      </div>
+      <div class="card">
+        <h3>🛡️ Multi-Tenant Isolation</h3>
+        <p>Conversations, visitors, and website properties are strictly segregated by workspace.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="site-info-bar">
+    Active Property ID: <strong id="site-id-badge">loading...</strong> &bull; Current Route: <span id="current-page-badge">/</span>
+  </div>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const siteId = urlParams.get('siteId') || 'site_main_01';
+    const page = urlParams.get('page') || '/';
+    const shouldOpen = urlParams.get('open') === '1' || urlParams.get('open') === 'true'; // default closed
+    const isTestData = urlParams.get('isTestData') === '1' || urlParams.get('isTestData') === 'true' || urlParams.get('isTest') === 'true';
+
+    document.getElementById('site-id-badge').textContent = siteId;
+    document.getElementById('current-page-badge').textContent = page;
+
+    // Dynamically update storefront brand name from query or config API
+    const paramSiteName = urlParams.get('siteName');
+    if (paramSiteName) {
+      document.getElementById('site-display-name').textContent = paramSiteName;
+    } else {
+      fetch('/api/widget/config/' + encodeURIComponent(siteId))
+        .then(r => r.json())
+        .then(data => {
+          if (data && data.name) {
+            document.getElementById('site-display-name').textContent = data.name;
+          }
+        })
+        .catch(() => {});
+    }
+
+    function triggerOpenChat() {
+      if (window.OmniChat && typeof window.OmniChat.open === 'function') {
+        window.OmniChat.open();
+      } else {
+        // Retry if script still loading
+        setTimeout(triggerOpenChat, 150);
+      }
+    }
+
+    function sendQuickPrompt(text) {
+      if (window.OmniChat && typeof window.OmniChat.sendMessage === 'function') {
+        window.OmniChat.sendMessage(text);
+      } else {
+        triggerOpenChat();
+      }
+    }
+
+    // Dynamically inject widget script with active site ID, isTestData flag, and auto-open flag
+    const script = document.createElement('script');
+    script.src = '/widget.js' + (isTestData ? '?isTestData=1' : '');
+    script.setAttribute('data-site-id', siteId);
+    if (isTestData) {
+      script.setAttribute('data-is-test', 'true');
+    }
+    if (shouldOpen) {
+      script.setAttribute('data-auto-open', 'true');
+    }
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>

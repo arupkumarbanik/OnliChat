@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="100%" height="100%" style="background: linear-gradient(135deg, #090d16 0%, #1e112a 50%, #0d1527 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <defs>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <text x="480" y="45" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">AI Response Generation Architecture</text>
+  <text x="480" y="72" text-anchor="middle" fill="#a78bfa" font-size="13">RAG Pipeline with Guardrails &amp; Fallback Mechanisms</text>
+
+  <g transform="translate(40, 110)" filter="url(#glow)">
+    <rect width="180" height="280" rx="14" fill="#182234" stroke="#334155" stroke-width="1.5"/>
+    <text x="20" y="35" fill="#38bdf8" font-size="12" font-weight="700">STAGE 1</text>
+    <text x="20" y="60" fill="#f8fafc" font-size="16" font-weight="600">Query Ingestion</text>
+    <rect x="15" y="80" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="105" fill="#94a3b8" font-size="12">Sanitize input</text>
+    <rect x="15" y="130" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="155" fill="#94a3b8" font-size="12">Detect language</text>
+    <rect x="15" y="180" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="205" fill="#94a3b8" font-size="12">Sentiment check</text>
+  </g>
+
+  <path d="M 230 250 L 265 250" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="4,4"/>
+
+  <g transform="translate(270, 110)" filter="url(#glow)">
+    <rect width="180" height="280" rx="14" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="20" y="35" fill="#a5b4fc" font-size="12" font-weight="700">STAGE 2</text>
+    <text x="20" y="60" fill="#f8fafc" font-size="16" font-weight="600">Vector Search</text>
+    <rect x="15" y="80" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="105" fill="#c7d2fe" font-size="12">Embed question</text>
+    <rect x="15" y="130" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="155" fill="#c7d2fe" font-size="12">Cosine matching</text>
+    <rect x="15" y="180" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="205" fill="#c7d2fe" font-size="12">Top-k retrieval</text>
+  </g>
+
+  <path d="M 460 250 L 495 250" stroke="#818cf8" stroke-width="2.5" stroke-dasharray="4,4"/>
+
+  <g transform="translate(500, 110)" filter="url(#glow)">
+    <rect width="180" height="280" rx="14" fill="#2e1065" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="20" y="35" fill="#e9d5ff" font-size="12" font-weight="700">STAGE 3</text>
+    <text x="20" y="60" fill="#f8fafc" font-size="16" font-weight="600">Prompt Augment</text>
+    <rect x="15" y="80" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="105" fill="#d8b4fe" font-size="12">System prompt</text>
+    <rect x="15" y="130" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="155" fill="#d8b4fe" font-size="12">Inject context docs</text>
+    <rect x="15" y="180" width="150" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="205" fill="#d8b4fe" font-size="12">Grounding rules</text>
+  </g>
+
+  <path d="M 690 250 L 725 250" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="4,4"/>
+
+  <g transform="translate(730, 110)" filter="url(#glow)">
+    <rect width="190" height="280" rx="14" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+    <text x="20" y="35" fill="#6ee7b7" font-size="12" font-weight="700">STAGE 4</text>
+    <text x="20" y="60" fill="#f8fafc" font-size="16" font-weight="600">Guardrails &amp; Send</text>
+    <rect x="15" y="80" width="160" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="105" fill="#a7f3d0" font-size="12">Evaluate confidence</text>
+    <rect x="15" y="130" width="160" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="155" fill="#a7f3d0" font-size="12">Simulate typing</text>
+    <rect x="15" y="180" width="160" height="40" rx="8" fill="#0f172a"/>
+    <text x="25" y="205" fill="#a7f3d0" font-size="12">Dispatch via WS</text>
+  </g>
+
+  <rect x="180" y="440" width="600" height="40" rx="20" fill="#0f172a" stroke="#334155"/>
+  <text x="480" y="465" text-anchor="middle" fill="#94a3b8" font-size="13">Zero hallucination: If grounding score &lt; 0.65, auto-escalates to human agent</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480" width="100%" height="100%" style="background: linear-gradient(135deg, #180928 0%, #2e104d 50%, #0d0f22 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <text x="470" y="45" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">Seamless AI-to-Human Escalation Workflow</text>
+  <text x="470" y="70" text-anchor="middle" fill="#c084fc" font-size="13">Preserving conversation context without customer repetition</text>
+
+  <g transform="translate(60, 110)">
+    <rect width="230" height="250" rx="14" fill="#24113e" stroke="#6b21a8" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#d8b4fe" font-size="15" font-weight="700">1. Trigger Events</text>
+    <rect x="15" y="60" width="200" height="42" rx="8" fill="#130822"/>
+    <text x="25" y="86" fill="#e9d5ff" font-size="12">• Customer asks for human</text>
+    <rect x="15" y="112" width="200" height="42" rx="8" fill="#130822"/>
+    <text x="25" y="138" fill="#e9d5ff" font-size="12">• Confidence drops &lt; 0.65</text>
+    <rect x="15" y="164" width="200" height="42" rx="8" fill="#130822"/>
+    <text x="25" y="190" fill="#e9d5ff" font-size="12">• Sensitive keywords (refund, VIP)</text>
+  </g>
+
+  <path d="M 300 235 L 360 235" stroke="#a855f7" stroke-width="3" stroke-dasharray="6,4"/>
+
+  <g transform="translate(370, 110)">
+    <rect width="230" height="250" rx="14" fill="#24113e" stroke="#6b21a8" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#d8b4fe" font-size="15" font-weight="700">2. Context Package</text>
+    <rect x="15" y="60" width="200" height="42" rx="8" fill="#130822"/>
+    <text x="25" y="86" fill="#e9d5ff" font-size="12">• Full chat history attached</text>
+    <rect x="15" y="112" width="200" height="42" rx="8" fill="#130822"/>
+    <text x="25" y="138" fill="#e9d5ff" font-size="12">• Lead metadata (email, name)</text>
+    <rect x="15" y="164" width="200" height="42" rx="8" fill="#130822"/>
+    <text x="25" y="190" fill="#e9d5ff" font-size="12">• Live page URL &amp; user intent</text>
+  </g>
+
+  <path d="M 610 235 L 670 235" stroke="#f97316" stroke-width="3" stroke-dasharray="6,4"/>
+
+  <g transform="translate(680, 110)">
+    <rect width="200" height="250" rx="14" fill="#381909" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#fed7aa" font-size="15" font-weight="700">3. Agent Takeover</text>
+    <rect x="15" y="60" width="170" height="42" rx="8" fill="#1f0c03"/>
+    <text x="25" y="86" fill="#ffedd5" font-size="12">• Sound &amp; visual alert</text>
+    <rect x="15" y="112" width="170" height="42" rx="8" fill="#1f0c03"/>
+    <text x="25" y="138" fill="#ffedd5" font-size="12">• Auto-assigned to agent</text>
+    <rect x="15" y="164" width="170" height="42" rx="8" fill="#1f0c03"/>
+    <text x="25" y="190" fill="#ffedd5" font-size="12">• Live typing &amp; whisper</text>
+  </g>
+
+  <text x="470" y="415" text-anchor="middle" fill="#94a3b8" font-size="13">Zero disruption: Widget notifies customer with "Connecting you to an agent..."</text>
+</svg>

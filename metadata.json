@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix OmniChat Live Support",
+  "description": "Production-oriented multi-tenant live chat \u0026 customer support platform with real-time messaging, embeddable widget, visitor tracking, and agent dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

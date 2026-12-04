@@ -1,0 +1,167 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Registered SaaS user / agent account",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "name": { "type": "string" },
+        "avatar": { "type": "string" },
+        "role": { "type": "string", "enum": ["owner", "admin", "agent"] },
+        "status": { "type": "string", "enum": ["online", "away", "offline"] },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "email", "name", "role", "createdAt"]
+    },
+    "Workspace": {
+      "title": "Workspace",
+      "description": "Multi-tenant business workspace container",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "logo": { "type": "string" },
+        "websiteUrl": { "type": "string" },
+        "timezone": { "type": "string" },
+        "ownerId": { "type": "string" },
+        "createdDate": { "type": "string" }
+      },
+      "required": ["id", "name", "ownerId", "createdDate"]
+    },
+    "Website": {
+      "title": "Website",
+      "description": "Website property registered under a workspace",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "workspaceId": { "type": "string" },
+        "name": { "type": "string" },
+        "domain": { "type": "string" },
+        "widgetStatus": { "type": "string", "enum": ["active", "offline", "hidden"] },
+        "widgetColor": { "type": "string" },
+        "welcomeMessage": { "type": "string" },
+        "headerText": { "type": "string" },
+        "autoReplyMessage": { "type": "string" },
+        "position": { "type": "string", "enum": ["bottom-right", "bottom-left"] },
+        "createdDate": { "type": "string" }
+      },
+      "required": ["id", "workspaceId", "name", "domain", "createdDate"]
+    },
+    "Visitor": {
+      "title": "Visitor",
+      "description": "Tracked website visitor session",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "siteId": { "type": "string" },
+        "workspaceId": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "sessionId": { "type": "string" },
+        "browser": { "type": "string" },
+        "device": { "type": "string" },
+        "os": { "type": "string" },
+        "ip": { "type": "string" },
+        "country": { "type": "string" },
+        "city": { "type": "string" },
+        "firstSeen": { "type": "string" },
+        "lastSeen": { "type": "string" },
+        "currentPage": { "type": "string" },
+        "pageTitle": { "type": "string" },
+        "status": { "type": "string", "enum": ["online", "away", "offline"] }
+      },
+      "required": ["id", "siteId", "workspaceId", "name", "firstSeen", "lastSeen", "status"]
+    },
+    "Conversation": {
+      "title": "Conversation",
+      "description": "Live chat thread between visitor and agents",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "workspaceId": { "type": "string" },
+        "siteId": { "type": "string" },
+        "visitorId": { "type": "string" },
+        "status": { "type": "string", "enum": ["open", "pending", "closed"] },
+        "assignedAgentId": { "type": ["string", "null"] },
+        "unreadCountByAgent": { "type": "number" },
+        "unreadCountByVisitor": { "type": "number" },
+        "priority": { "type": "string", "enum": ["normal", "high", "urgent"] },
+        "lastMessageAt": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "workspaceId", "siteId", "visitorId", "status", "createdAt"]
+    },
+    "Message": {
+      "title": "Message",
+      "description": "Individual chat message record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "conversationId": { "type": "string" },
+        "siteId": { "type": "string" },
+        "workspaceId": { "type": "string" },
+        "senderType": { "type": "string", "enum": ["visitor", "agent", "system"] },
+        "senderId": { "type": "string" },
+        "senderName": { "type": "string" },
+        "senderAvatar": { "type": "string" },
+        "text": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "read": { "type": "boolean" },
+        "isInternalNote": { "type": "boolean" },
+        "citations": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["id", "conversationId", "senderType", "senderId", "text", "timestamp"]
+    },
+    "KnowledgeSource": {
+      "title": "KnowledgeSource",
+      "description": "Business knowledge source or document scoped to website",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "workspaceId": { "type": "string" },
+        "siteId": { "type": "string" },
+        "type": { "type": "string", "enum": ["business_info", "custom_doc", "faq", "url"] },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "content": { "type": "string" },
+        "status": { "type": "string", "enum": ["published", "draft"] },
+        "enabled": { "type": "boolean" },
+        "citationsLabel": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "workspaceId", "siteId", "type", "title", "content", "status", "enabled"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User account documents"
+    },
+    "workspaces/{workspaceId}": {
+      "schema": "Workspace",
+      "description": "Workspace records"
+    },
+    "workspaces/{workspaceId}/websites/{websiteId}": {
+      "schema": "Website",
+      "description": "Websites scoped to workspace"
+    },
+    "workspaces/{workspaceId}/websites/{websiteId}/knowledge/{knowledgeId}": {
+      "schema": "KnowledgeSource",
+      "description": "Knowledge records scoped to website and workspace"
+    },
+    "workspaces/{workspaceId}/visitors/{visitorId}": {
+      "schema": "Visitor",
+      "description": "Visitors scoped to workspace"
+    },
+    "workspaces/{workspaceId}/conversations/{conversationId}": {
+      "schema": "Conversation",
+      "description": "Conversations scoped to workspace"
+    },
+    "workspaces/{workspaceId}/conversations/{conversationId}/messages/{messageId}": {
+      "schema": "Message",
+      "description": "Messages scoped to conversation"
+    }
+  }
+}

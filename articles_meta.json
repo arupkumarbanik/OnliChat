@@ -1,0 +1,458 @@
+[
+  {
+    "id": "introduction",
+    "category": "getting-started",
+    "title": "Introduction",
+    "screenshot": "Dashboard Overview"
+  },
+  {
+    "id": "what-is-omnichat",
+    "category": "getting-started",
+    "title": "What is OmniChat?",
+    "screenshot": "OmniChat Architecture & Flow"
+  },
+  {
+    "id": "creating-an-account",
+    "category": "getting-started",
+    "title": "Creating an Account",
+    "screenshot": "Account Registration Screen"
+  },
+  {
+    "id": "login-dashboard",
+    "category": "getting-started",
+    "title": "Login & Dashboard",
+    "screenshot": "Dashboard Overview"
+  },
+  {
+    "id": "workspace-setup",
+    "category": "getting-started",
+    "title": "Workspace Setup",
+    "screenshot": "Workspace Settings Screen"
+  },
+  {
+    "id": "first-website-setup",
+    "category": "getting-started",
+    "title": "First Website Setup",
+    "screenshot": "Add Website Modal"
+  },
+  {
+    "id": "installing-the-chat-widget",
+    "category": "getting-started",
+    "title": "Installing the Chat Widget",
+    "screenshot": "Widget Studio - Installation Code"
+  },
+  {
+    "id": "first-customer-conversation",
+    "category": "getting-started",
+    "title": "Your First Customer Conversation",
+    "screenshot": "Inbox Conversation View"
+  },
+  {
+    "id": "dashboard-overview",
+    "category": "core-features",
+    "title": "Dashboard Overview",
+    "screenshot": "Dashboard Overview"
+  },
+  {
+    "id": "conversations-inbox",
+    "category": "core-features",
+    "title": "Conversations / Inbox",
+    "screenshot": "Conversations / Inbox Interface"
+  },
+  {
+    "id": "visitors",
+    "category": "core-features",
+    "title": "Visitors",
+    "screenshot": "Real-time Visitors Screen"
+  },
+  {
+    "id": "leads-crm",
+    "category": "core-features",
+    "title": "Leads & CRM",
+    "screenshot": "Leads & CRM Database"
+  },
+  {
+    "id": "knowledge-base",
+    "category": "core-features",
+    "title": "Knowledge Base",
+    "screenshot": "Knowledge Base Articles Screen"
+  },
+  {
+    "id": "ai-agent",
+    "category": "core-features",
+    "title": "AI Agent",
+    "screenshot": "AI Agent Studio"
+  },
+  {
+    "id": "chat-widget",
+    "category": "core-features",
+    "title": "Chat Widget",
+    "screenshot": "Widget Studio"
+  },
+  {
+    "id": "automations",
+    "category": "core-features",
+    "title": "Automations",
+    "screenshot": "Automations Builder"
+  },
+  {
+    "id": "analytics",
+    "category": "core-features",
+    "title": "Analytics",
+    "screenshot": "Analytics Overview Dashboard"
+  },
+  {
+    "id": "websites",
+    "category": "core-features",
+    "title": "Websites",
+    "screenshot": "Websites Management"
+  },
+  {
+    "id": "email-transcripts",
+    "category": "core-features",
+    "title": "Email & Transcripts",
+    "screenshot": "Email Transcript Settings"
+  },
+  {
+    "id": "team-agents",
+    "category": "core-features",
+    "title": "Team & Agents",
+    "screenshot": "Team & Agents Roster"
+  },
+  {
+    "id": "settings",
+    "category": "core-features",
+    "title": "Settings",
+    "screenshot": "Master Settings Screen"
+  },
+  {
+    "id": "knowledge-base-overview",
+    "category": "knowledge-base",
+    "title": "Overview",
+    "screenshot": "Knowledge Base Overview"
+  },
+  {
+    "id": "articles",
+    "category": "knowledge-base",
+    "title": "Articles",
+    "screenshot": "Article Editor Screen"
+  },
+  {
+    "id": "faqs",
+    "category": "knowledge-base",
+    "title": "FAQs",
+    "screenshot": "FAQ Management Screen"
+  },
+  {
+    "id": "website-sources",
+    "category": "knowledge-base",
+    "title": "Website Sources",
+    "screenshot": "Website Sources Crawler"
+  },
+  {
+    "id": "documents",
+    "category": "knowledge-base",
+    "title": "Documents",
+    "screenshot": "Document Upload & Parsing"
+  },
+  {
+    "id": "business-information",
+    "category": "knowledge-base",
+    "title": "Business Information",
+    "screenshot": "Business Information Settings"
+  },
+  {
+    "id": "categories",
+    "category": "knowledge-base",
+    "title": "Categories",
+    "screenshot": "Knowledge Base Categories"
+  },
+  {
+    "id": "knowledge-gaps",
+    "category": "knowledge-base",
+    "title": "Knowledge Gaps",
+    "screenshot": "Knowledge Gaps Triage Screen"
+  },
+  {
+    "id": "grounding-inspector",
+    "category": "knowledge-base",
+    "title": "Grounding Inspector",
+    "screenshot": "Grounding Inspector Drawer"
+  },
+  {
+    "id": "how-ai-agent-works",
+    "category": "ai-agent",
+    "title": "How AI Agent Works",
+    "screenshot": "AI Response Architecture Flowchart"
+  },
+  {
+    "id": "knowledge-grounding",
+    "category": "ai-agent",
+    "title": "Knowledge Grounding",
+    "screenshot": "Knowledge Grounding Flow"
+  },
+  {
+    "id": "ai-responses",
+    "category": "ai-agent",
+    "title": "AI Responses",
+    "screenshot": "AI Response Customizer"
+  },
+  {
+    "id": "ai-vs-human-agent",
+    "category": "ai-agent",
+    "title": "AI vs Human Agent",
+    "screenshot": "Handoff Workflow Diagram"
+  },
+  {
+    "id": "ai-typing-indicator",
+    "category": "ai-agent",
+    "title": "AI Typing Indicator",
+    "screenshot": "AI Typing Indicator Preview"
+  },
+  {
+    "id": "smart-response-routing",
+    "category": "ai-agent",
+    "title": "Smart Response Routing",
+    "screenshot": "Smart Response Routing Flow"
+  },
+  {
+    "id": "ai-usage-safety",
+    "category": "ai-agent",
+    "title": "AI Usage & Safety",
+    "screenshot": "Safety & Guardrails Panel"
+  },
+  {
+    "id": "widget-setup",
+    "category": "chat-widget",
+    "title": "Widget Setup",
+    "screenshot": "Widget Studio - Setup Tab"
+  },
+  {
+    "id": "widget-appearance",
+    "category": "chat-widget",
+    "title": "Widget Appearance",
+    "screenshot": "Widget Appearance Studio"
+  },
+  {
+    "id": "brand-colors",
+    "category": "chat-widget",
+    "title": "Brand Colors",
+    "screenshot": "Widget Brand Colors Palette"
+  },
+  {
+    "id": "pre-chat-form",
+    "category": "chat-widget",
+    "title": "Pre-chat Form",
+    "screenshot": "Pre-chat Form Builder"
+  },
+  {
+    "id": "proactive-help-nudge",
+    "category": "chat-widget",
+    "title": "Proactive Help Nudge",
+    "screenshot": "Proactive Help Nudge Builder"
+  },
+  {
+    "id": "opening-minimizing-closing",
+    "category": "chat-widget",
+    "title": "Opening / Minimizing / Closing",
+    "screenshot": "Widget Window Controls"
+  },
+  {
+    "id": "human-agent-typing",
+    "category": "chat-widget",
+    "title": "Human Agent Typing",
+    "screenshot": "Live Typing Indicator in Action"
+  },
+  {
+    "id": "mobile-behaviour",
+    "category": "chat-widget",
+    "title": "Mobile Behaviour",
+    "screenshot": "Mobile Widget Mockup"
+  },
+  {
+    "id": "installing-widget-on-a-website",
+    "category": "chat-widget",
+    "title": "Installing Widget on a Website",
+    "screenshot": "CMS Installation Guides"
+  },
+  {
+    "id": "automation-overview",
+    "category": "automations",
+    "title": "Automation Overview",
+    "screenshot": "Automations Dashboard"
+  },
+  {
+    "id": "triggers",
+    "category": "automations",
+    "title": "Triggers",
+    "screenshot": "Trigger Selector Drawer"
+  },
+  {
+    "id": "conditions",
+    "category": "automations",
+    "title": "Conditions",
+    "screenshot": "Condition Logic Builder"
+  },
+  {
+    "id": "actions",
+    "category": "automations",
+    "title": "Actions",
+    "screenshot": "Action Selector Panel"
+  },
+  {
+    "id": "creating-an-automation",
+    "category": "automations",
+    "title": "Creating an Automation",
+    "screenshot": "Complete Automation Workflow"
+  },
+  {
+    "id": "automation-templates",
+    "category": "automations",
+    "title": "Automation Templates",
+    "screenshot": "Automation Templates Gallery"
+  },
+  {
+    "id": "analytics-overview",
+    "category": "analytics",
+    "title": "Analytics Overview",
+    "screenshot": "Analytics Executive Dashboard"
+  },
+  {
+    "id": "dashboard-metrics",
+    "category": "analytics",
+    "title": "Dashboard Metrics",
+    "screenshot": "KPI Definitions & Benchmarks"
+  },
+  {
+    "id": "conversations-analytics",
+    "category": "analytics",
+    "title": "Conversations Analytics",
+    "screenshot": "Conversations Analytics Report"
+  },
+  {
+    "id": "visitor-analytics",
+    "category": "analytics",
+    "title": "Visitor Analytics",
+    "screenshot": "Visitor Demographics & Geography"
+  },
+  {
+    "id": "lead-analytics",
+    "category": "analytics",
+    "title": "Lead Analytics",
+    "screenshot": "Lead Acquisition Velocity"
+  },
+  {
+    "id": "conversion-funnel",
+    "category": "analytics",
+    "title": "Conversion Funnel",
+    "screenshot": "Conversion Funnel Visualization"
+  },
+  {
+    "id": "agent-analytics",
+    "category": "analytics",
+    "title": "Agent Analytics",
+    "screenshot": "Agent Leaderboard Scorecard"
+  },
+  {
+    "id": "ai-analytics",
+    "category": "analytics",
+    "title": "AI Analytics",
+    "screenshot": "AI Performance & Token Analytics"
+  },
+  {
+    "id": "knowledge-analytics",
+    "category": "analytics",
+    "title": "Knowledge Analytics",
+    "screenshot": "Knowledge Base Content Performance"
+  },
+  {
+    "id": "exporting-reports",
+    "category": "analytics",
+    "title": "Exporting Reports",
+    "screenshot": "Report Export Dialog"
+  },
+  {
+    "id": "profile",
+    "category": "account-security",
+    "title": "Profile",
+    "screenshot": "User Profile Settings"
+  },
+  {
+    "id": "workspace",
+    "category": "account-security",
+    "title": "Workspace",
+    "screenshot": "Workspace Administration Screen"
+  },
+  {
+    "id": "team-members",
+    "category": "account-security",
+    "title": "Team Members",
+    "screenshot": "Team Member Management"
+  },
+  {
+    "id": "roles-permissions",
+    "category": "account-security",
+    "title": "Roles & Permissions",
+    "screenshot": "Roles & Permissions Matrix"
+  },
+  {
+    "id": "authentication",
+    "category": "account-security",
+    "title": "Authentication",
+    "screenshot": "Two-Factor Authentication Setup"
+  },
+  {
+    "id": "privacy",
+    "category": "account-security",
+    "title": "Privacy",
+    "screenshot": "Privacy & Compliance Controls"
+  },
+  {
+    "id": "security",
+    "category": "account-security",
+    "title": "Security",
+    "screenshot": "Security Overview & IP Whitelist"
+  },
+  {
+    "id": "widget-not-appearing",
+    "category": "troubleshooting",
+    "title": "Widget Not Appearing",
+    "screenshot": "Browser Console Inspection"
+  },
+  {
+    "id": "widget-not-opening",
+    "category": "troubleshooting",
+    "title": "Widget Not Opening",
+    "screenshot": "Element Z-Index Inspector"
+  },
+  {
+    "id": "ai-not-responding",
+    "category": "troubleshooting",
+    "title": "AI Not Responding",
+    "screenshot": "AI Agent Status Check"
+  },
+  {
+    "id": "knowledge-base-not-answering",
+    "category": "troubleshooting",
+    "title": "Knowledge Base Not Answering",
+    "screenshot": "Grounding Score Inspection"
+  },
+  {
+    "id": "agent-typing-not-showing",
+    "category": "troubleshooting",
+    "title": "Agent Typing Not Showing",
+    "screenshot": "WebSocket Connection Monitor"
+  },
+  {
+    "id": "login-problems",
+    "category": "troubleshooting",
+    "title": "Login Problems",
+    "screenshot": "Password Reset Screen"
+  },
+  {
+    "id": "common-errors",
+    "category": "troubleshooting",
+    "title": "Common Errors",
+    "screenshot": "Error Diagnostics Table"
+  }
+]

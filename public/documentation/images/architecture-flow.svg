@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="100%" height="100%" style="background: linear-gradient(135deg, #0b1120 0%, #1e1b4b 50%, #0f172a 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Title -->
+  <text x="500" y="50" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="700" letter-spacing="-0.5">OmniChat Unified Conversation &amp; Intelligence Flow</text>
+  <text x="500" y="78" text-anchor="middle" fill="#94a3b8" font-size="14">Multi-Tier Architecture: Visitor → Triggers → AI Grounding → Human Handoff</text>
+
+  <!-- Step 1: Website Visitor & Widget -->
+  <g transform="translate(60, 120)" filter="url(#shadow)">
+    <rect width="240" height="340" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <rect width="240" height="48" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="28" cy="24" r="6" fill="#ea580c"/>
+    <text x="44" y="29" fill="#f8fafc" font-size="15" font-weight="600">Website Visitor</text>
+    <text x="24" y="85" fill="#94a3b8" font-size="12">EMBEDDED CHAT WIDGET</text>
+    <rect x="20" y="100" width="200" height="52" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="32" y="125" fill="#e2e8f0" font-size="13" font-weight="500">Live Visitor Session</text>
+    <text x="32" y="142" fill="#64748b" font-size="11">Real-time page tracking</text>
+
+    <rect x="20" y="165" width="200" height="52" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="32" y="190" fill="#e2e8f0" font-size="13" font-weight="500">Visitor Message / Query</text>
+    <text x="32" y="207" fill="#64748b" font-size="11">Pre-chat lead form capture</text>
+
+    <rect x="20" y="230" width="200" height="52" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="32" y="255" fill="#e2e8f0" font-size="13" font-weight="500">CRM Lead Synced</text>
+    <text x="32" y="272" fill="#64748b" font-size="11">Email, country, IP address</text>
+  </g>
+
+  <!-- Arrow 1 to 2 -->
+  <path d="M 300 290 L 370 290" stroke="#f97316" stroke-width="2.5" stroke-dasharray="6,4" fill="none"/>
+  <polygon points="370,290 360,285 360,295" fill="#f97316"/>
+
+  <!-- Step 2: Automation & Routing Engine -->
+  <g transform="translate(380, 120)" filter="url(#shadow)">
+    <rect width="240" height="340" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <rect width="240" height="48" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="28" cy="24" r="6" fill="#3b82f6"/>
+    <text x="44" y="29" fill="#f8fafc" font-size="15" font-weight="600">Smart Engine</text>
+    <text x="24" y="85" fill="#94a3b8" font-size="12">ROUTING &amp; AUTOMATION</text>
+
+    <rect x="20" y="100" width="200" height="52" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="32" y="125" fill="#e2e8f0" font-size="13" font-weight="500">Trigger Evaluation</text>
+    <text x="32" y="142" fill="#64748b" font-size="11">Page, keyword, hours check</text>
+
+    <rect x="20" y="165" width="200" height="52" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="32" y="190" fill="#e2e8f0" font-size="13" font-weight="500">Knowledge Grounding</text>
+    <text x="32" y="207" fill="#64748b" font-size="11">Cosine similarity retrieval</text>
+
+    <rect x="20" y="230" width="200" height="52" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="32" y="255" fill="#e2e8f0" font-size="13" font-weight="500">Guardrails &amp; Safety</text>
+    <text x="32" y="272" fill="#64748b" font-size="11">Confidence score threshold</text>
+  </g>
+
+  <!-- Arrow 2 to 3 (Split: AI vs Human) -->
+  <path d="M 620 220 L 690 190" stroke="#10b981" stroke-width="2.5" fill="none"/>
+  <polygon points="690,190 680,186 683,196" fill="#10b981"/>
+
+  <path d="M 620 360 L 690 390" stroke="#8b5cf6" stroke-width="2.5" fill="none"/>
+  <polygon points="690,390 683,384 680,394" fill="#8b5cf6"/>
+
+  <!-- Step 3A: AI Agent Response -->
+  <g transform="translate(700, 110)" filter="url(#shadow)">
+    <rect width="240" height="150" rx="16" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+    <circle cx="28" cy="24" r="6" fill="#34d399"/>
+    <text x="44" y="29" fill="#f8fafc" font-size="15" font-weight="600">AI Agent Response</text>
+    <text x="24" y="65" fill="#a7f3d0" font-size="12">CONFIDENCE ≥ 0.70</text>
+    <text x="24" y="90" fill="#e2e8f0" font-size="13">Answers in &lt;1.5 seconds</text>
+    <text x="24" y="112" fill="#cbd5e1" font-size="12">Grounded in verified FAQs,</text>
+    <text x="24" y="130" fill="#cbd5e1" font-size="12">Articles, and docs</text>
+  </g>
+
+  <!-- Step 3B: Human Team Inbox -->
+  <g transform="translate(700, 310)" filter="url(#shadow)">
+    <rect width="240" height="150" rx="16" fill="#4c1d95" stroke="#8b5cf6" stroke-width="1.5"/>
+    <circle cx="28" cy="24" r="6" fill="#c084fc"/>
+    <text x="44" y="29" fill="#f8fafc" font-size="15" font-weight="600">Human Agent Inbox</text>
+    <text x="24" y="65" fill="#e9d5ff" font-size="12">LOW CONFIDENCE / REQUEST</text>
+    <text x="24" y="90" fill="#e2e8f0" font-size="13">Real-time sound alert</text>
+    <text x="24" y="112" fill="#cbd5e1" font-size="12">Live typing indicators &amp;</text>
+    <text x="24" y="130" fill="#cbd5e1" font-size="12">full context handoff</text>
+  </g>
+
+  <!-- Footer note -->
+  <rect x="250" y="500" width="500" height="34" rx="17" fill="#1e293b" stroke="#334155"/>
+  <text x="500" y="522" text-anchor="middle" fill="#94a3b8" font-size="13">OmniChat Engine handles 70%+ of inquiries automatically with zero hallucination</text>
+</svg>

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OmniChat Documentation · AI Customer Communication Platform</title>
+  <meta name="description" content="Official documentation for OmniChat: Live Chat, AI Agent, Knowledge Base, Automations, CRM, Analytics, and Website Widget.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://omnichat.example/documentation/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="OmniChat">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="OmniChat Documentation · AI Customer Communication Platform">
+  <meta property="og:description" content="Official documentation for OmniChat: Live Chat, AI Agent, Knowledge Base, Automations, CRM, Analytics, and Website Widget.">
+  <meta property="og:url" content="https://omnichat.example/documentation/">
+  <meta property="og:image" content="https://omnichat.example/og-image.png">
+  <meta property="og:image:alt" content="OmniChat Documentation">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OmniChat Documentation · AI Customer Communication Platform">
+  <meta name="twitter:description" content="Official documentation for OmniChat: Live Chat, AI Agent, Knowledge Base, Automations, CRM, Analytics, and Website Widget.">
+  <meta name="twitter:image" content="https://omnichat.example/og-image.png">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://omnichat.example/#organization",
+        "name": "OmniChat",
+        "url": "https://omnichat.example",
+        "logo": "https://omnichat.example/favicon.svg"
+      },
+      {
+        "@type": "TechArticle",
+        "headline": "OmniChat Documentation",
+        "description": "Official documentation for OmniChat: Live Chat, AI Agent, Knowledge Base, Automations, CRM, Analytics, and Website Widget.",
+        "url": "https://omnichat.example/documentation/",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://omnichat.example/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://omnichat.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Documentation",
+            "item": "https://omnichat.example/documentation/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Reading Progress Indicator -->
+  <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="docs-header">
+    <div class="header-container">
+      <div class="header-left">
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="#introduction" class="brand-logo" title="OmniChat Documentation Home">
+          <div class="logo-mark">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <circle cx="9" cy="10" r="1" fill="currentColor"></circle>
+              <circle cx="12" cy="10" r="1" fill="currentColor"></circle>
+              <circle cx="15" cy="10" r="1" fill="currentColor"></circle>
+            </svg>
+          </div>
+          <span class="logo-name">OmniChat</span>
+          <span class="logo-badge">Docs</span>
+        </a>
+      </div>
+
+      <div class="header-search">
+        <div class="search-box" id="search-trigger">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-placeholder">Search documentation (76 articles)...</span>
+          <kbd class="search-kbd" id="search-kbd">Ctrl K</kbd>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <a href="https://omnichat.example" target="_blank" rel="noopener" class="header-link">
+          <span>Main Website</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+        <a href="https://omnichat.example" target="_blank" rel="noopener" class="btn-dashboard">
+          <span>Login / Dashboard</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="docs-layout">
+    <!-- Sidebar Overlay for Mobile -->
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+    <!-- Left Navigation Sidebar -->
+    <aside id="docs-sidebar" class="docs-sidebar">
+      <div class="sidebar-header-mobile">
+        <div class="sidebar-mobile-title">Documentation</div>
+        <button id="close-sidebar-btn" class="close-sidebar-btn" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Search in mobile sidebar -->
+      <div class="sidebar-search-mobile">
+        <button class="mobile-search-btn" id="mobile-search-trigger">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Search documentation...</span>
+        </button>
+      </div>
+
+      <!-- Quick Nav Link to Overview -->
+      <div class="sidebar-quick-nav">
+        <a href="#introduction" class="quick-nav-link" id="nav-home-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          <span>Documentation Home</span>
+        </a>
+      </div>
+
+      <!-- Categories Navigation Tree -->
+      <nav class="sidebar-nav" id="sidebar-nav" aria-label="Documentation navigation">
+        <!-- Rendered dynamically by script.js -->
+      </nav>
+
+      <div class="sidebar-footer-note">
+        <div class="sidebar-note-title">Need direct support?</div>
+        <p class="sidebar-note-text">Our team is available on the live chat widget at <a href="https://omnichat.example" target="_blank" rel="noopener">omnichat.example</a>.</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main id="docs-main" class="docs-main">
+      <div class="main-content-wrapper">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb-nav" aria-label="Breadcrumbs" id="breadcrumb-nav">
+          <a href="#introduction">Docs</a>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-category" id="breadcrumb-category">Getting Started</span>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-current" id="breadcrumb-current">Introduction</span>
+        </nav>
+
+        <!-- Article Container -->
+        <article class="article-content" id="article-content">
+          <!-- Rendered dynamically by script.js -->
+        </article>
+
+        <!-- Feedback Section -->
+        <section class="feedback-section" id="feedback-section">
+          <div class="feedback-box">
+            <div class="feedback-question">
+              <span class="feedback-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </span>
+              <span class="feedback-text">Was this article helpful?</span>
+            </div>
+            <div class="feedback-buttons" id="feedback-buttons">
+              <button class="feedback-btn" id="btn-feedback-yes" data-value="yes">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+                </svg>
+                <span>Yes</span>
+              </button>
+              <button class="feedback-btn" id="btn-feedback-no" data-value="no">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"></path>
+                </svg>
+                <span>No</span>
+              </button>
+            </div>
+            <div class="feedback-response" id="feedback-response" style="display: none;">
+              <span>Thank you for your feedback!</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Article Pagination (Prev / Next) -->
+        <nav class="article-pagination" id="article-pagination" aria-label="Article navigation">
+          <!-- Rendered dynamically by script.js -->
+        </nav>
+      </div>
+
+      <!-- Right Table of Contents Sidebar -->
+      <aside class="docs-toc" id="docs-toc">
+        <div class="toc-sticky-container">
+          <div class="toc-header">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="8" y1="6" x2="21" y2="6"></line>
+              <line x1="8" y1="12" x2="21" y2="12"></line>
+              <line x1="8" y1="18" x2="21" y2="18"></line>
+              <line x1="3" y1="6" x2="3.01" y2="6"></line>
+              <line x1="3" y1="12" x2="3.01" y2="12"></line>
+              <line x1="3" y1="18" x2="3.01" y2="18"></line>
+            </svg>
+            <span>ON THIS PAGE</span>
+          </div>
+          <nav class="toc-nav" id="toc-nav">
+            <!-- Rendered dynamically by script.js -->
+          </nav>
+
+          <div class="toc-callout">
+            <div class="toc-callout-badge">PRO TIP</div>
+            <div class="toc-callout-text">OmniChat's Knowledge Grounding answers questions accurately from your official documents & FAQs.</div>
+            <a href="#how-ai-agent-works" class="toc-callout-link">Learn How AI Works →</a>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Search Modal Dialog -->
+  <div id="search-modal" class="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="search-modal-backdrop" id="search-modal-backdrop"></div>
+    <div class="search-modal-container">
+      <div class="search-modal-header">
+        <svg class="search-modal-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input 
+          type="text" 
+          id="search-input" 
+          class="search-modal-input" 
+          placeholder="Search all 76 articles by title, keywords, or content..." 
+          autocomplete="off" 
+          spellcheck="false"
+        >
+        <button id="search-modal-close" class="search-modal-close" aria-label="Close search dialog">
+          <kbd>ESC</kbd>
+        </button>
+      </div>
+
+      <div class="search-modal-body">
+        <div id="search-stats" class="search-stats">Type at least 2 characters to search across all guides...</div>
+        <div id="search-results-list" class="search-results-list">
+          <!-- Dynamically populated -->
+        </div>
+        <div id="search-empty-state" class="search-empty-state" style="display: none;">
+          <div class="empty-icon">🔍</div>
+          <div class="empty-title">No matching documentation found</div>
+          <div class="empty-subtitle">Try searching for keywords like "widget", "knowledge base", "automations", or "agent".</div>
+        </div>
+      </div>
+
+      <div class="search-modal-footer">
+        <div class="search-shortcuts">
+          <span class="shortcut-item"><kbd>↑</kbd><kbd>↓</kbd> to navigate</span>
+          <span class="shortcut-item"><kbd>↵</kbd> to select</span>
+          <span class="shortcut-item"><kbd>esc</kbd> to close</span>
+        </div>
+        <span class="search-footer-brand">OmniChat Docs</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Floating Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Footer (Exact OmniChat Brand Specification) -->
+  <footer class="docs-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand-col">
+          <a href="#introduction" class="footer-logo">
+            <div class="logo-mark">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                <circle cx="9" cy="10" r="1" fill="currentColor"></circle>
+                <circle cx="12" cy="10" r="1" fill="currentColor"></circle>
+                <circle cx="15" cy="10" r="1" fill="currentColor"></circle>
+              </svg>
+            </div>
+            <span class="footer-brand-name">OmniChat</span>
+          </a>
+          <p class="footer-tagline">Chat • Automate • Grow</p>
+          <p class="footer-description">AI-powered customer communication platform bringing Live Chat, Knowledge Base, AI Agent, and Visitor Intelligence together.</p>
+        </div>
+
+        <!-- Product -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Product</h4>
+          <ul class="footer-links">
+            <li><a href="#ai-agent">AI Agent</a></li>
+            <li><a href="#conversations-inbox">Live Chat</a></li>
+            <li><a href="#knowledge-base">Knowledge Base</a></li>
+            <li><a href="#automations">Automations</a></li>
+            <li><a href="#leads-crm">CRM</a></li>
+            <li><a href="#analytics">Analytics</a></li>
+          </ul>
+        </div>
+
+        <!-- Solutions -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Solutions</h4>
+          <ul class="footer-links">
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">E-commerce</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Education</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Healthcare</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Real Estate</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Agencies</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Local Business</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#common-errors">Help Center</a></li>
+            <li><a href="#introduction">Documentation</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Blog</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">API</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Status</a></li>
+          </ul>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">About</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Contact</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Careers</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Terms of Service</a></li>
+            <li><a href="https://omnichat.example" target="_blank" rel="noopener">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2026 OmniChat. All rights reserved.
+        </div>
+        <div class="footer-badge">
+          Made with <span class="heart-icon">❤️</span> in India
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Copy action -->
+  <div id="toast-notification" class="toast-notification" role="status" aria-live="polite">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toast-text">Copied to clipboard!</span>
+  </div>
+
+  <!-- Documentation Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

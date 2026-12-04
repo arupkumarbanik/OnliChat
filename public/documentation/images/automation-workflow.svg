@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="100%" height="100%" style="background: linear-gradient(135deg, #111827 0%, #1e1e38 50%, #0a0e1a 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <text x="460" y="45" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">Automation Rule Logic: Trigger → Condition → Action</text>
+  <text x="460" y="70" text-anchor="middle" fill="#f59e0b" font-size="13">Visual Rule Engine with Compound Conditions</text>
+
+  <g transform="translate(60, 115)">
+    <rect width="230" height="260" rx="14" fill="#1f2937" stroke="#eab308" stroke-width="1.5"/>
+    <rect width="230" height="42" rx="14" fill="#713f12"/>
+    <text x="20" y="27" fill="#fef08a" font-size="13" font-weight="700">1. WHEN (TRIGGER)</text>
+    <text x="20" y="70" fill="#e2e8f0" font-size="14" font-weight="600">Visitor Behavior</text>
+    <rect x="15" y="85" width="200" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="110" fill="#9ca3af" font-size="12">• Visitor lands on /pricing</text>
+    <rect x="15" y="135" width="200" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="160" fill="#9ca3af" font-size="12">• Time on page &gt; 30s</text>
+    <rect x="15" y="185" width="200" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="210" fill="#9ca3af" font-size="12">• Message contains keyword</text>
+  </g>
+
+  <path d="M 300 245 L 350 245" stroke="#eab308" stroke-width="3" stroke-dasharray="6,4"/>
+
+  <g transform="translate(360, 115)">
+    <rect width="230" height="260" rx="14" fill="#1f2937" stroke="#3b82f6" stroke-width="1.5"/>
+    <rect width="230" height="42" rx="14" fill="#1e3a8a"/>
+    <text x="20" y="27" fill="#93c5fd" font-size="13" font-weight="700">2. IF (CONDITIONS)</text>
+    <text x="20" y="70" fill="#e2e8f0" font-size="14" font-weight="600">Attribute Filters</text>
+    <rect x="15" y="85" width="200" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="110" fill="#9ca3af" font-size="12">• Country == "United States"</text>
+    <rect x="15" y="135" width="200" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="160" fill="#9ca3af" font-size="12">• Working hours == TRUE</text>
+    <rect x="15" y="185" width="200" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="210" fill="#9ca3af" font-size="12">• Previous visits &gt; 2</text>
+  </g>
+
+  <path d="M 600 245 L 650 245" stroke="#10b981" stroke-width="3" stroke-dasharray="6,4"/>
+
+  <g transform="translate(660, 115)">
+    <rect width="200" height="260" rx="14" fill="#1f2937" stroke="#10b981" stroke-width="1.5"/>
+    <rect width="200" height="42" rx="14" fill="#064e3b"/>
+    <text x="20" y="27" fill="#a7f3d0" font-size="13" font-weight="700">3. THEN (ACTIONS)</text>
+    <text x="20" y="70" fill="#e2e8f0" font-size="14" font-weight="600">Automated Result</text>
+    <rect x="15" y="85" width="170" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="110" fill="#9ca3af" font-size="12">• Send welcome nudge</text>
+    <rect x="15" y="135" width="170" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="160" fill="#9ca3af" font-size="12">• Assign to Sales Lead</text>
+    <rect x="15" y="185" width="170" height="40" rx="6" fill="#111827"/>
+    <text x="25" y="210" fill="#9ca3af" font-size="12">• Tag "High Intent"</text>
+  </g>
+</svg>

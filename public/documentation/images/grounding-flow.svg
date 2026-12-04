@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="100%" height="100%" style="background: linear-gradient(135deg, #04101e 0%, #0d1e36 50%, #020914 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <text x="460" y="45" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">Knowledge Grounding &amp; Confidence Pipeline</text>
+  <text x="460" y="70" text-anchor="middle" fill="#38bdf8" font-size="13">Transforming raw knowledge sources into verified answers</text>
+
+  <g transform="translate(60, 110)">
+    <rect width="220" height="260" rx="12" fill="#13233a" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="20" y="35" fill="#38bdf8" font-size="14" font-weight="700">Raw Sources</text>
+    <rect x="15" y="55" width="190" height="36" rx="6" fill="#091424"/>
+    <text x="25" y="78" fill="#cbd5e1" font-size="12">FAQs &amp; Q&amp;A Pairs</text>
+    <rect x="15" y="100" width="190" height="36" rx="6" fill="#091424"/>
+    <text x="25" y="123" fill="#cbd5e1" font-size="12">Help Center Articles</text>
+    <rect x="15" y="145" width="190" height="36" rx="6" fill="#091424"/>
+    <text x="25" y="168" fill="#cbd5e1" font-size="12">PDF &amp; Text Documents</text>
+    <rect x="15" y="190" width="190" height="36" rx="6" fill="#091424"/>
+    <text x="25" y="213" fill="#cbd5e1" font-size="12">Crawled Website Pages</text>
+  </g>
+
+  <path d="M 290 240 L 350 240" stroke="#0ea5e9" stroke-width="3" stroke-dasharray="6,4"/>
+
+  <g transform="translate(360, 110)">
+    <rect width="220" height="260" rx="12" fill="#13233a" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="20" y="35" fill="#38bdf8" font-size="14" font-weight="700">Chunking &amp; Index</text>
+    <rect x="15" y="55" width="190" height="48" rx="6" fill="#091424"/>
+    <text x="25" y="78" fill="#cbd5e1" font-size="12">Semantic chunking</text>
+    <text x="25" y="93" fill="#64748b" font-size="10">250-500 tokens per chunk</text>
+    <rect x="15" y="115" width="190" height="48" rx="6" fill="#091424"/>
+    <text x="25" y="138" fill="#cbd5e1" font-size="12">High-dim vector embeddings</text>
+    <text x="25" y="153" fill="#64748b" font-size="10">Cosine similarity cache</text>
+    <rect x="15" y="175" width="190" height="48" rx="6" fill="#091424"/>
+    <text x="25" y="198" fill="#cbd5e1" font-size="12">Freshness validation</text>
+    <text x="25" y="213" fill="#64748b" font-size="10">Auto-reindex on edit</text>
+  </g>
+
+  <path d="M 590 240 L 650 240" stroke="#10b981" stroke-width="3" stroke-dasharray="6,4"/>
+
+  <g transform="translate(660, 110)">
+    <rect width="200" height="260" rx="12" fill="#063c2c" stroke="#059669" stroke-width="1.5"/>
+    <text x="20" y="35" fill="#34d399" font-size="14" font-weight="700">Grounded Output</text>
+    <rect x="15" y="55" width="170" height="48" rx="6" fill="#022c22"/>
+    <text x="25" y="78" fill="#e2e8f0" font-size="12">Direct Quotation</text>
+    <text x="25" y="93" fill="#6ee7b7" font-size="10">Zero speculative drift</text>
+    <rect x="15" y="115" width="170" height="48" rx="6" fill="#022c22"/>
+    <text x="25" y="138" fill="#e2e8f0" font-size="12">Confidence Score</text>
+    <text x="25" y="153" fill="#6ee7b7" font-size="10">0.00 to 1.00 rating</text>
+    <rect x="15" y="175" width="170" height="48" rx="6" fill="#022c22"/>
+    <text x="25" y="198" fill="#e2e8f0" font-size="12">Source Citation</text>
+    <text x="25" y="213" fill="#6ee7b7" font-size="10">Link to source article</text>
+  </g>
+
+  <text x="460" y="420" text-anchor="middle" fill="#94a3b8" font-size="13">Grounded answers protect company brand trust and guarantee factual accuracy</text>
+</svg>

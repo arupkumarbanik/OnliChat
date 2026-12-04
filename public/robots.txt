@@ -1,0 +1,43 @@
+# robots.txt for https://omnichat.example
+# Production Technical SEO Configuration
+
+User-agent: *
+Allow: /
+Allow: /product/
+Allow: /solutions/
+Allow: /resources/
+Allow: /company/
+Allow: /documentation/
+Allow: /privacy
+Allow: /terms
+Allow: /cookies
+Allow: /grievance
+
+# Ensure search engines can access and render CSS, JavaScript, fonts, and images
+Allow: /*.js$
+Allow: /*.css$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.svg$
+Allow: /*.webp$
+Allow: /*.ico$
+Allow: /*.woff$
+Allow: /*.woff2$
+
+# Disallow private, authenticated, administrative, and testing areas
+Disallow: /login
+Disallow: /signup
+Disallow: /app/
+Disallow: /app/*
+Disallow: /dashboard/
+Disallow: /dashboard/*
+Disallow: /super-admin/
+Disallow: /super-admin/*
+Disallow: /api/
+Disallow: /api/*
+Disallow: /test-widget.html
+Disallow: /external-demo.html
+
+# XML Sitemap Location
+Sitemap: https://omnichat.example/sitemap.xml

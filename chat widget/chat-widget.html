@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>OmniChat — Chat Widget Preview</title>
+  <meta name="description" content="Preview of the embeddable OmniChat customer-facing live-chat widget.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== OmniChat widget (1/2): stylesheet ===== -->
+  <link rel="stylesheet" href="chat-widget.css">
+
+  <!-- Minimal host-page styling for this preview only — NOT part of the widget -->
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #F4F6FA;
+      color: #10213D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      box-sizing: border-box;
+    }
+    .host-note {
+      max-width: 520px;
+      background: #fff;
+      border: 1px solid #E6EAF0;
+      border-radius: 16px;
+      padding: 28px 30px;
+      box-shadow: 0 10px 30px rgba(16, 33, 61, 0.06);
+    }
+    .host-note h1 { font-size: 20px; margin: 0 0 6px; }
+    .host-note p  { margin: 0 0 14px; color: #5B6B82; font-size: 14px; line-height: 1.55; }
+    .host-note pre {
+      margin: 0;
+      padding: 14px 16px;
+      background: #10213D;
+      color: #E6EAF0;
+      border-radius: 10px;
+      font-size: 12.5px;
+      line-height: 1.6;
+      overflow-x: auto;
+    }
+    .host-note code { color: #FFB38A; }
+  </style>
+</head>
+<body>
+
+  <!-- Preview-only placeholder for your existing page content. Delete when integrating. -->
+  <main class="host-note" aria-label="Integration note">
+    <h1>OmniChat widget preview</h1>
+    <p>This page stands in for your existing website. The widget in the bottom-right corner is fully self-contained — add these two lines to any page to embed it:</p>
+    <pre><code>&lt;link rel="stylesheet" href="chat-widget.css"&gt;
+&lt;script src="chat-widget.js" defer&gt;&lt;/script&gt;</code></pre>
+  </main>
+
+  <!-- ===== OmniChat widget (2/2): script (injects its own markup into <body>) ===== -->
+  <script src="chat-widget.js" defer></script>
+</body>
+</html>

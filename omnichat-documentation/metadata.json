@@ -1,0 +1,6 @@
+{
+  "name": "OmniChat Documentation",
+  "description": "Complete standalone documentation website for OmniChat, an AI-powered customer communication platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
