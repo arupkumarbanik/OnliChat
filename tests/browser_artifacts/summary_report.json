@@ -1,0 +1,117 @@
+{
+  "total": 11,
+  "passed": 11,
+  "failed": 0,
+  "results": [
+    {
+      "testName": "TEST 1 – INITIAL LOAD",
+      "status": "PASS",
+      "details": {
+        "fullChatWindowClosed": true,
+        "launcherVisible": true,
+        "proactiveNudgeAppeared": true,
+        "noAutomaticWindowOpen": true
+      }
+    },
+    {
+      "testName": "TEST 2 – NUDGE NO",
+      "status": "PASS",
+      "details": {
+        "nudgeDisappeared": true,
+        "fullWidgetRemainsClosed": true,
+        "noAutomaticReopen": true
+      }
+    },
+    {
+      "testName": "TEST 3 – NUDGE YES",
+      "status": "PASS",
+      "details": {
+        "nudgeAppearedBeforeClick": true,
+        "nudgeDisappeared": true,
+        "fullChatWidgetOpened": true
+      }
+    },
+    {
+      "testName": "TEST 4 – MINIMIZE",
+      "status": "PASS",
+      "details": {
+        "fullWindowMinimized": true,
+        "launcherRemainsVisible": true,
+        "clickingLauncherReopens": true,
+        "nudgeDidNotReappear": true
+      }
+    },
+    {
+      "testName": "TEST 5 – CLOSE",
+      "status": "PASS",
+      "details": {
+        "fullWidgetClosed": true,
+        "launcherRemainsVisible": true,
+        "nudgeDisappeared": true,
+        "widgetDoesNotAutoReopen": true
+      }
+    },
+    {
+      "testName": "TEST 6 – RELOAD AFTER CLOSE",
+      "status": "PASS",
+      "details": {
+        "fullWidgetRemainsClosedOnReload": true,
+        "nudgeSuppressedByExplicitClose": true,
+        "clickingLauncherOpensNormally": true
+      }
+    },
+    {
+      "testName": "TEST 7 – KNOWLEDGE BASE",
+      "status": "PASS",
+      "details": {
+        "pricingAnswerMatch": true,
+        "pricingExcerpt": "We offer two subscription tiers: the Basic Plan at $10/month and the Pro Plan at $25/month",
+        "termsAnswerMatch": true,
+        "termsExcerpt": "You can read our Terms and Conditions here: https://acmecloud.io/terms 8:00 PM",
+        "privacyAnswerMatch": true,
+        "privacyExcerpt": "You can read our Privacy Policy here: https://acme.com/privacy 8:00 PM"
+      }
+    },
+    {
+      "testName": "TEST 8 – AI TYPING",
+      "status": "PASS",
+      "details": {
+        "typingIndicatorAppeared": true,
+        "typingIndicatorText": "AI is typing...",
+        "animatedDotsCount": 3,
+        "indicatorDisappearedCleanly": true,
+        "noStuckTypingIndicator": true
+      }
+    },
+    {
+      "testName": "TEST 9 – HUMAN AGENT TYPING",
+      "status": "PASS",
+      "details": {
+        "agentTypingIndicatorAppeared": true,
+        "displayedAgentName": "Demo Owner is typing...",
+        "animatedDotsCount": 3,
+        "indicatorDisappearedOnStop": true
+      }
+    },
+    {
+      "testName": "TEST 10 – CONSOLE",
+      "status": "PASS",
+      "details": {
+        "uncaughtErrorsCount": 0,
+        "errorsFound": []
+      }
+    },
+    {
+      "testName": "TEST 11 – NETWORK / AI CALLS",
+      "status": "PASS",
+      "details": {
+        "widgetInitializationOpenRouterCalls": 0,
+        "pricingOpenRouterCalls": 0,
+        "termsOpenRouterCalls": 0,
+        "privacyOpenRouterCalls": 0,
+        "complexQuestionCalls": 0,
+        "deterministicRouterMatches": 21
+      }
+    }
+  ]
+}
